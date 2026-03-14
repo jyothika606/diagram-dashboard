@@ -1,0 +1,34 @@
+.dashboard-container {
+  padding: 20px;
+}
+
+.layout {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.viewer {
+  flex: 2;
+}
+
+.components {
+  flex: 1;
+}
+
+.component-item {
+  padding: 8px;
+  margin: 5px;
+  cursor: pointer;
+  background: #eee;
+}
+
+.component-item.active {
+  background: #bde0fe;
+}
+
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+  }
+}
